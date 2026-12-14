@@ -1,5 +1,123 @@
 [
  {
+  "surum": "1.1.42",
+  "tarih": "2026-12-14",
+  "maddeler": [
+   {
+    "baslik": "Ana Sayfa bildirimleri: tarih sırası ve 'Yapıldı'",
+    "tur": "onemli",
+    "kitle": "personel_disi",
+    "aciklama": "Bildirimler türe göre değil, tek liste hâlinde tarihe göre sıralanır (geçmiş ve en yakın önce). Bildirimi yapılmış olanlar (SGK bildirgesi kaydı, icra cevabı, yeni evrak, iş kazası bildirimi vb.) artık hatırlatılmaz. Kayıtta karşılığı olmayan hatırlatmalar (deneme süresi, MUHSGK, ihbar son günü, evrak, engel raporu) sağ tık › 'Yapıldı olarak işaretle…' ile kapatılır; işaret sistem günlüğüne yazılır ve Ayarlar'dan geri alınabilir.",
+    "nasil": "Ana Sayfa › bildirime sağ tık › Yapıldı olarak işaretle…"
+   },
+   {
+    "baslik": "İhbar bildirimi: işçi tarafı",
+    "tur": "yeni",
+    "kitle": "ik",
+    "aciklama": "İhbar sihirbazında önce bildiren (İşveren / İşçi) seçilir. İşçi tarafı türleri: istifa (işçinin ihbar öneli ve öneli kullanmazsa ihbar tazminatı borcu bilgisi), askerlik, emeklilik, malullük aylığı, yaş dışındaki şartlar (prim/gün), kadın işçinin evlenmesi, haklı nedenle derhâl fesih (md.24 sağlık / ahlak ve iyiniyet / zorlayıcı sebep) ve deneme süresinde fesih. Her türde SGK çıkış kodu, kıdem hakkı, istenecek belgeler ve işçi imzalı dilekçe örneği gelir. Listede 'Bildiren' sütunu var. İstifada öneli kullanmadan ayrılan işçinin ihbar tazminatı, seçime göre son ücretten kesilir ('İhbar tazminatı (işçi borcu)' kesintisi) ya da yalnız bilgi olarak gösterilir. Evlilik nedeniyle ayrılışta evlilik tarihi sorulur; talep evlilikten itibaren 1 yıl içinde değilse kıdem tazminatı hesaplanmaz. Kıdem hakkı son çalışma günü itibarıyla en az 1 yıl çalışma şartıyla belirlenir.",
+    "nasil": "Hukuk › İhbar Bildirimleri › Yeni"
+   },
+   {
+    "baslik": "Kullanılmayan izin ücreti ödeme dökümü",
+    "tur": "yeni",
+    "kitle": "maas",
+    "aciklama": "İşten ayrılan personelin kullanılmayan yıllık izin ücretinin (İş K. md.59) nasıl ödendiği tek sayfalık dökümde görünür: hak edilen ve kullanılan izin, günlük brüt × gün, çıkış bordrosundaki SGK, işsizlik, gelir ve damga vergisi kesintileri, net tutar, bordro dönemi, onay ve ödeme tarihi; altta personel ve işveren imzası. Ödenmemişse aynı menüden çıkış bordrosuna eklenir. Tazminat hesabı ve ibraname tahmin yerine bordroda ödenen izin ücretini yazar; izin kartında 'Çıkışta ücreti ödenen' satırı çıkar. Bakiye panelinde 'Ödendi' artık yalnız çıkış bordrosu onaylanınca yazılır.",
+    "nasil": "İzin Yönetimi › Bakiye/Ücret Paneli › Göster: İşten Ayrılanlar › sağ tık › İzin Ücreti Ödeme Dökümü"
+   },
+   {
+    "baslik": "İcra: harici bildirim yazısı yükleme",
+    "tur": "yeni",
+    "kitle": "ik",
+    "aciklama": "İşten ayrılan personelin icra dairesine program dışında (UYAP, elden, posta, KEP) gönderilen bildirim yazısı icra dosyasına yüklenebilir (PDF, JPG, PNG, TIF). Yazı kişinin özlüğüne de kaydedilir ve ayrılış bildirimi hatırlatması kendiliğinden kalkar. Bir dosyaya birden çok yazı yüklenebilir; silme yalnız Yönetici, Patron ve İK Müdürü'nde. Yazısı olan icra dosyası silinemez.",
+    "nasil": "Hukuk › İcra Takip › satıra sağ tık › Harici Bildirim Yazısı Yükle…"
+   },
+   {
+    "baslik": "Dosya adlarında tarih gün.ay.yıl",
+    "tur": "iyilestirme",
+    "kitle": "hepsi",
+    "aciklama": "PDF, Excel ve Word olarak kaydedilen dosyaların adında tarih artık gün.ay.yıl biçimindedir (ör. Gelmeyenler_10.12.2026, Puantaj_12.2026). Yedek dosyalarının adı değişmedi.",
+    "nasil": ""
+   },
+   {
+    "baslik": "Program simgesi yenilendi",
+    "tur": "iyilestirme",
+    "kitle": "hepsi",
+    "aciklama": "Program simgesi Uyras ailesinin yeşil saatli simgesiyle değişti. Masaüstünde eski simge görünürse bilgisayarı yeniden başlatınca düzelir.",
+    "nasil": ""
+   },
+   {
+    "baslik": "Ağdaki bilgisayarda personel kartı açılıyor",
+    "tur": "onemli",
+    "kitle": "hepsi",
+    "aciklama": "Ağdaki ikinci bilgisayarda (terminalde) personel kartı açılmıyordu: mevzuat tanımları hazırlanırken ağ bağlantısında hata oluşuyordu. Düzeltildi (10.11.2026).",
+    "nasil": "Personel Listesi › kişiye çift tık"
+   },
+   {
+    "baslik": "Kiosk PIN'i artık kurulum koduyla belirlenir",
+    "tur": "onemli",
+    "kitle": "personel_disi",
+    "aciklama": "Kioskta ilk PIN doğum tarihiyle değil, İK'nın verdiği 6 haneli tek kullanımlık kurulum koduyla belirlenir (7 gün geçerli). Kodu Yönetici, Patron ve İK Müdürü üretir; kod bir kez gösterilir, istenirse fiş basılır ve elden verilir. Sıfırlama PIN'i siler ve yeni kod üretir. İlk PIN, kiosktaki PIN penceresinde 'İlk giriş (kurulum kodu)' düğmesiyle belirlenir; kayıtlı olmayan ya da kilitli T.C.'ye de aynı genel mesaj verilir. Mevcut PIN'ler geçerli kalır. Ağdaki bütün bilgisayarlar bu sürüme güncellenmelidir.",
+    "nasil": "Personel Listesi › sağ tık › PDKS ve İzin › Kiosk PIN'i / Kurulum Kodu…"
+   },
+   {
+    "baslik": "Onaylı bordroyu yeniden onaylama",
+    "tur": "iyilestirme",
+    "kitle": "maas",
+    "aciklama": "Onaylı bir kişiyi ya da ayı yeniden onaylamak yalnız Yönetici, Patron ve İK Müdürü'ne açıktır; eski ve yeni tutarlar sistem günlüğüne yazılır. İlk onay Yetki Matrisi'ne göre değişmedi.",
+    "nasil": "Onay Merkezi"
+   },
+   {
+    "baslik": "Yetki Matrisi'nde 'Banka ve Hesaplar' sütunu",
+    "tur": "iyilestirme",
+    "kitle": "ust",
+    "aciklama": "Personel IBAN'ları ve banka tanımları ayrı sütunda; İK Asistanı'na açık başlar (bordro ekranları ona kapalı). Muhasebe, Saha Şefi ve Personel rolünde kapalı başlar.",
+    "nasil": "Sistem › Kullanıcı ve Güvenlik › Yetki Matrisi"
+   },
+   {
+    "baslik": "Maaş ödeme günü: pusula ve sözleşme",
+    "tur": "onemli",
+    "kitle": "maas",
+    "aciklama": "Maaş ödeme günü girilince pusulada 'Ödeme Tarihi' basılır ve iş sözleşmesinin ücret maddesi bu güne göre yazılır. Girilmezse pusulada boş tarih alanı, sözleşmede eski '15'i' metni kalır. Pusuladaki ödeme dönemi ay içinde giren ya da çıkan kişide fiilî çalışma tarihleriyle yazılır.",
+    "nasil": "Bordro › ⋯ İşlemler › Maaş Ödeme Günü (Yönetici ve İK Müdürü)"
+   },
+   {
+    "baslik": "Yetki değişiklikleri",
+    "tur": "onemli",
+    "kitle": "ust",
+    "aciklama": "Maaş göremeyen roller toplu kalem, avans/prim, Avans / Masraf Talepleri, BES ve sabit kalem ekranlarına giremez. İcra dosyası silme (yalnız ödemesiz dosya), KVKK ayarları ve bölüm tanımları yalnız Yönetici, Patron ve İK Müdürü'nde. Patron onay kaldırabilir ve kiosktan çıkabilir. 'Banka ve Hesaplar' kapalı rolde IBAN personel listesinde, Excel'de ve kartta da gizlenir. Personel rolünde Raporlar kapalı başlar. İK Asistanı'nda Bordro ve Finans kapalı başladığı için mevzuat bildirimleri ona gelmez (matristen açılabilir). Bölüme kısıtlı kullanıcı yalnız kendi bölümünün kişilerinin T.C. Kimlik No, iletişim, IBAN, izin, PDKS ve özlük kayıtlarını görür; bu sınır ağda ana bilgisayarda da uygulanır. Başka bölümlerin kişilerinde yalnız ad, bölüm ve görev görünür (onay zinciri için); ağdaki bilgisayarda maaş görmez. KVKK ayarları ağdan da yalnız bu üç rolle değiştirilir. Saha Şefi çıkış kodunu, cihazı düzenleyemeyen rol cihaz şifresini görmez. Maaş içeren belgeleri (pusula, ibraname, sözleşme) maaş göremeyen rol açamaz. Kiosk kurulum kodu 5 hatalı denemede iptal olur.",
+    "nasil": "Sistem › Kullanıcı ve Güvenlik › Yetki Matrisi"
+   },
+   {
+    "baslik": "Onaylı aya yazma engellendi",
+    "tur": "iyilestirme",
+    "kitle": "personel_disi",
+    "aciklama": "Avans/Prim 'Dönemi Onayla' bordrosu onaylı kişiyi atlar; kart birleştirme onaylı aya kayıt taşımaz; dosyadan PDKS aktarımında onaylı aya düşen basımlar bekletilir ve Eşleştirme'de '⏸ bekletilen' diye ayrı görünür (tanımsız sayılmaz); Gece Toplu Giriş kapalı aya yazmaz. İzin işlemlerinde bordro onayı artık kişi bazında aranır.",
+    "nasil": ""
+   },
+   {
+    "baslik": "Belge düzeltmeleri",
+    "tur": "iyilestirme",
+    "kitle": "ik",
+    "aciklama": "Çalışma Belgesi çalışmaya devam eden kişide 'çalışmaktadır' diye basılır. 18 yaş altı çalışana fazla çalışma hükümleri olmadan sözleşme basılır. İhbar sihirbazına kıdem tazminatı doğuran istifa türleri (askerlik, emeklilik, evlilik) eklendi. Savunma ve İhtar'a yetkili imzası ve tebellüğden kaçınma tutanağı, fazla çalışma onayına yıl eklendi. Excel çıktıları da renksiz (mürekkep dostu); puantajda renk yerine işaret kullanılır: HT* (ücreti düşen hafta tatili), D* (kayıtsız devamsız gün), (X) plan, RT / Ar (resmî tatil / arife). Gelmeyenler listesinin başlık zemini korunur. Çalışma Belgesi'nde md.28 atfı yalnız işten ayrılana verilen belgede yer alır. Babalık izni dilekçesi kadın personel için oluşturulmaz. İmza kutularında 'Personel' yazılır. Dava dosyasına 'Arabulucunun görevlendirildiği tarih' alanı eklendi; 3 haftalık süre bu tarihten hesaplanır (açık dosyalarda bu tarihi girin). Kadın Çalışanlar Gece Çalışması raporunda servis ulaşımı da denetlenir. Kiosk terminali birden çok ekranlıysa öteki ekranlar kilit süresince kapatılır.",
+    "nasil": ""
+   },
+   {
+    "baslik": "E-posta: şifresiz bağlantı kaldırıldı",
+    "tur": "onemli",
+    "kitle": "yonetici",
+    "aciklama": "E-posta (SMTP) ayarında 'Yok' güvenlik seçeneği kaldırıldı; şifre ve pusulalar şifreli bağlantıyla gider. Eski ayar kendiliğinden şifreli bağlantıya geçer; sunucu şifreli bağlantıyı desteklemiyorsa gönderim hata verir (sunucuda STARTTLS ya da SSL açılmalı).",
+    "nasil": "Sistem › Firma ve Tanımlar › E-posta (SMTP) Ayarları"
+   },
+   {
+    "baslik": "Bu sürümdeki diğer düzeltmeler",
+    "tur": "iyilestirme",
+    "kitle": "personel_disi",
+    "aciklama": "İK Asistanı maaş içeren bordro ekranlarına giremez. Onaylı ayda toplu ek ödeme / kesinti girişi yapılamaz. Adında özel işaret olan kişide pusula e-postası durmuyor. Engellilik indirimi bordroda uygulanıyor; 2025-2026 tutarları Mevzuat Tanımları'nda. Yıl parametresi girilmemiş ayda brüt maaş net gibi ödenmiyor, program uyarı veriyor. MUHSGK'da asgari ücretli satırın türü düzeltildi. Pusulada yemek kartı ve toplu taşıma kartı ayrı satırda, ödeme tarihi alanı var, kesintiler türüne göre ayrı satırda; kompakt pusulada fazla çalışma satırı eklendi. İbranamede ayni ödemeler ayrı gösterilir. Uzun adlı listelerde PDF yazısı okunur boyutta kalıyor. Ağ güvenliği güçlendirildi. Tek bordro esasında otomatik BES'li kişi varken bordronun açılmaması düzeltildi. Engellilik indirimi rapor bitiş tarihinde biter; yılın tutarı yoksa uyarı çıkar. Telefondan aynı anda gelen evraklar birbirinin üzerine yazılmıyor. hata.log büyüyünce kayıt kesilmiyor. Grup şirketin yedekleri ana şirketçe silinmiyor. O yılın parametreleri girilmemişse brüt maaş dilekçe, tazminat, ihbar, icra, dava paketi ve serbest zaman ücretinde net sayılmaz; tutar yerine 'parametre eksik' uyarısı çıkar. Yıl içinde asgari ücret değişirse MESEM ücreti ve kısa çalışma tavanı o ayın tutarıyla hesaplanır. Bordro listesinde ve bazı listelerde başlık süzgeci eklendi. e-imza sürücüsü bilgisayara özel ve yalnız güvenli klasörden seçilir; başka klasördeki sürücü yeniden kurulmalıdır.",
+    "nasil": ""
+   }
+  ]
+ },
+ {
   "surum": "1.1.41",
   "tarih": "2026-11-09",
   "maddeler": [
@@ -7,7 +125,7 @@
     "baslik": "Yeni bordro ekranı: önce yapılacaklar",
     "tur": "onemli",
     "kitle": "maas",
-    "aciklama": "Bordro ekranı sadeleşti: üstte dönem, 1 Hesaplandı › 2 Kontrol › 3 Onay adımları ve duruma göre tek ana düğme (Sorunları Gider / Onay Merkezi). Yazdır, Excel, geçen ayla karşılaştırma ve diğer işler '⋯ İşlemler' menüsünde. 'Yapılacaklar' sekmesi sorunları türe göre toplar; her işin düğmesi ilgili ekranı açar. Eksik basım ya da PDKS kaydı olmayan güne çift tıklayınca Günlük Takip o günde, kişi seçili açılır. İşe giriş ve çıkış tarihleri sütun olarak eklendi. Kişiye çift tıklayınca Hesap Pusulası ya da Giriş-Çıkış ve Hesap Dökümü seçilir.",
+    "aciklama": "Bordro ekranı sadeleşti: üstte dönem, 1 Hesaplandı › 2 Kontrol › 3 Onay adımları ve duruma göre tek ana düğme (Sorunları Gider / Onay Merkezi). Yazdır, Excel, geçen ayla karşılaştırma ve diğer işler '⋯ İşlemler' menüsünde. 'Yapılacaklar' sekmesi sorunları türe göre toplar; her işin düğmesi ilgili ekranı açar. Eksik basım ya da PDKS kaydı olmayan güne çift tıklayınca Günlük Takip o günde, kişi seçili açılır. İşe giriş ve çıkış tarihleri sütun olarak eklendi. Kişiye çift tıklayınca Hesap Pusulası açılır; Yönetici ve Patron rollerinde Giriş-Çıkış ve Hesap Dökümü de seçilebilir.",
     "nasil": "Bordro",
     "hedef": "sayfa:bordro",
     "menu": "Bordro"
@@ -20,7 +138,7 @@
     "nasil": "Bordro › ⋯ İşlemler › Maaş Kilidini Güncel Maaşla Yenile"
    },
    {
-    "baslik": "Onay Merkezi yalnız o ay çalışanları gösterir",
+    "baslik": "Onay Merkezi yalnız o ay çalışan personeli gösterir",
     "tur": "iyilestirme",
     "kitle": "maas",
     "aciklama": "SGK / Gelir Vergisi Onay Merkezi'nde seçilen ay en az bir gün çalışmış kişiler listelenir (bordro ekranıyla aynı); o ay onaylanmış kayıt her zaman görünür.",
@@ -31,7 +149,7 @@
     "baslik": "Bordro hesap seçenekleri ve mevzuat tanımları",
     "tur": "onemli",
     "kitle": "ust",
-    "aciklama": "Yeni Mevzuat Tanımları ekranı: aylık parametreler, SGK belge türleri (hazine indirimi SGK tablosuna göre), ücret türleri (SGK / GV / DV, kısmi istisna), harcırah gündelikleri ve hesap seçenekleri. Hesap esası (gerçek maaş + SSK / tek bordro), fazla mesai esası (net / brüt), ilk 2 gün istirahatin ödenmesi, Cumartesi mesai çarpanı ve haftalık 45 saat yöntemi seçilebilir. Varsayılanlar bugünkü hesabı değiştirmez: fazla mesai verisi olan firmada esas 'net' kalır.",
+    "aciklama": "Yeni Mevzuat Tanımları ekranı: aylık parametreler, SGK belge türleri (hazine indirimi SGK tablosuna göre), ücret türleri (SGK / GV / DV, kısmi istisna), harcırah gündelikleri ve hesap seçenekleri. Hesap esası (gerçek maaş + SSK / tek bordro), Fazla Mesai Saat Ücreti (net / brüt) ve ilk 2 gün istirahatin ödenmesi seçilebilir. Cumartesi mesai çarpanı ve haftalık 45 saat yöntemi PDKS Ayarları › Tanımlar › Mesai Kuralları'ndadır. Varsayılanlar bugünkü hesabı değiştirmez: fazla mesai verisi olan firmada esas 'net' kalır.",
     "nasil": "Sistem › Mali Parametreler › Mevzuat Tanımları",
     "hedef": "sayfa:mevzuat_tanimlari",
     "menu": "Mevzuat Tanımları"
@@ -44,7 +162,7 @@
     "nasil": "Bordro"
    },
    {
-    "baslik": "e-Vizite: ayrılan çalışanın raporu",
+    "baslik": "e-Vizite: ayrılan personelin raporu",
     "tur": "onemli",
     "kitle": "personel_disi",
     "aciklama": "Çıkıştan sonra (ya da işe girişten önce) alınan rapor 'çalışma dönemi dışında' görünür: çalıştı / çalışmadı bildirimi ve izne aktarma yapılmaz, e-Vizite'de 'Personelim Değildir' işaretlemeniz istenir. Programın daha önce açtığı izin geri alınır (onaylı aya düşen izne dokunulmaz). Yeniden işe girişte rapor yeni karta taşınır; çıkışı aşan raporun izni çıkış gününe kırpılır.",
@@ -54,14 +172,14 @@
     "baslik": "İşten ayrılanların kalan izinleri",
     "tur": "yeni",
     "kitle": "personel_disi",
-    "aciklama": "Yıllık İzin Bakiye Paneli'nde 'Göster: İşten Ayrılanlar (son 5 yıl)': çıkış günündeki kalan izin ve kullanılmayan izin ücretinin (İş K. md.59) ödendi / taslak / ödenmedi durumu, ödenmediyse zamanaşımı tarihi.",
-    "nasil": "İzin Yönetimi › Yıllık İzin Bakiye/Ücret Paneli"
+    "aciklama": "İzin Yönetimi › Bakiye/Ücret Paneli'nde 'Göster: İşten Ayrılanlar (son 5 yıl)': çıkış günündeki kalan izin ve kullanılmayan izin ücretinin (İş K. md.59) ödendi / taslak / ödenmedi durumu, ödenmediyse zamanaşımı tarihi.",
+    "nasil": "İzin Yönetimi › Bakiye/Ücret Paneli"
    },
    {
     "baslik": "PDKS: yeni rapor ve imzalı form",
     "tur": "yeni",
     "kitle": "personel_disi",
-    "aciklama": "Raporlar'a 'Elle Düzeltilen Giriş-Çıkışlar' eklendi (aylık / yıllık, Bu Ay - Geçen Ay - Bu Yıl düğmeleri). Taranmış imzalı elle kayıt formu rapordan ya da Değişiklik Geçmişi'nden kişinin özlüğüne eklenir. Rapor hazırlanırken 'İşlem sürüyor' penceresi çıkar; ekran donmaz, rapor iki kez başlatılamaz.",
+    "aciklama": "Raporlar'a 'Elle Düzeltilen Giriş-Çıkışlar' eklendi (aylık / yıllık, Bu Ay - Geçen Ay - Bu Yıl düğmeleri). Taranmış imzalı elle kayıt formu rapordan ya da Değişiklik Geçmişi'nden kişinin özlüğüne eklenir. Rapor hazırlanırken 'İşlem Sürüyor' penceresi çıkar; ekran donmaz, rapor iki kez başlatılamaz.",
     "nasil": "PDKS › Raporlar › Elle Düzeltilen Giriş-Çıkışlar"
    },
    {
@@ -75,14 +193,14 @@
     "baslik": "Özlük ve izin türleri",
     "tur": "iyilestirme",
     "kitle": "ik",
-    "aciklama": "Özlük evrak tanımlarına 20 tür eklendi; kişi bazında 'İstenen Evraklar' işaretlenir, yüklenene kadar eksik sayılır. Şua İzni, Kısmi Süreli Çalışılmayan Gün ve Ücretli Denkleştirme İzni türleri eklendi.",
+    "aciklama": "Özlük evrak tanımlarına 20 tür eklendi; kişi bazında 'İstenen Evraklar' işaretlenir, yüklenene kadar eksik sayılır. Şua İzni, Kısmi Süreli Çalışılmayan Gün ve Denkleştirme İzni (Ücretli) türleri eklendi.",
     "nasil": "Personel kartı › Özlük Dosyası"
    },
    {
     "baslik": "Diğer düzeltmeler",
     "tur": "iyilestirme",
     "kitle": "personel_disi",
-    "aciklama": "Bordrosu onaylı kişide puantaj düzeltmesi reddedilir, toplu işlemde atlanır. Kiosk pencereleri öne alınır. md.29 tebliğ geçerliliği dönemle sınırlandı. Ağdaki bilgisayarda bazı yetki ve kayıt denetimleri sıkılaştırıldı.",
+    "aciklama": "Bordrosu onaylı kişide puantaj düzeltmesi reddedilir, toplu işlemde atlanır. Kiosk pencereleri öne alınır. İş K. md.29 tebliğ geçerliliği dönemle sınırlandı. Ağdaki bilgisayarda bazı yetki ve kayıt denetimleri sıkılaştırıldı.",
     "nasil": ""
    }
   ]
@@ -103,14 +221,14 @@
     "tur": "onemli",
     "kitle": "yonetici",
     "aciklama": "Puantaj Düzeltme ile Puantaj Onay ve Kilit ayrı sütun oldu. Firma, bölüm, banka ve vergi tanımları da matrise bağlandı. Matriste kaydı olmayan rolde bordro, disiplin ve personel havuzu bazı rollerde kapalı başlar. Matrisinizi bir kez gözden geçirin.",
-    "nasil": "Sistem › Kullanıcı ve Rol Yönetimi › Yetki Matrisi"
+    "nasil": "Sistem › Kullanıcı ve Güvenlik › Yetki Matrisi"
    },
    {
     "baslik": "Muhasebe rolü bordroyu kullanabilir",
     "tur": "onemli",
     "kitle": "ust",
     "aciklama": "Muhasebe, ağdaki bilgisayarda da bordro ekranını kullanır ve maaşları görür; ama yalnız o firmanın Yetki Matrisi'nde Bordro ve Finans açıksa. Program bu hücreyi kendiliğinden açmaz, grup şirkette her firma ayrı karar verir. Muhasebe kartta maaş değiştiremez; firma, vergi ve dava ekranlarına giremez.",
-    "nasil": "Sistem › Kullanıcı ve Rol Yönetimi › Yetki Matrisi › Muhasebe › Bordro ve Finans"
+    "nasil": "Sistem › Kullanıcı ve Güvenlik › Yetki Matrisi › Muhasebe › Bordro ve Finans"
    },
    {
     "baslik": "PDKS: basımlar sırayla giriş ve çıkış sayılır",
@@ -145,7 +263,7 @@
     "tur": "onemli",
     "kitle": "ik",
     "aciklama": "Aydınlatma metni 2026-2 sürümü oldu: çalışanların imzası 'güncel değil' görünür, yeniden imzalatın. Biyometrik veriyle mesai takibi için Kurul'un 2026/921 sayılı kararına göre metin ve Ana Sayfa uyarısı netleştirildi. Aday başvuru formu ve saklama süresi metinleri güncellendi.",
-    "nasil": "İK › KVKK"
+    "nasil": "Mevzuat › KVKK Uyum Merkezi"
    },
    {
     "baslik": "Yeni raporlar: kadın gece çalışması, toplu işçi çıkarma",
@@ -326,7 +444,7 @@
     "tur": "iyilestirme",
     "kitle": "personel_disi",
     "aciklama": "Servis listesi (tümü) çıktısında her araç yeni sayfada başlar, satırlar tek satırdır. Araç sayfaya sığmazsa başlığıyla sonraki sayfada sürer.",
-    "nasil": "Servis › Yazdır › Servis listesi (tümü)"
+    "nasil": "Servis › Servisler › Yazdır › Servis listesi (tümü)"
    },
    {
     "baslik": "Yazdırma menüsü sadeleşti",
@@ -511,7 +629,7 @@
     "baslik": "Servis artık ayrı menüde ve plan otomatik",
     "tur": "yeni",
     "kitle": "personel_disi",
-    "aciklama": "Servis, üst menüde kendi yerine taşındı: Plan, Servisler, Personel Ulaşımı, Maliyet ve Ayarlar. Program personel adreslerinden araç sayısını, güzergahı, durakları ve servis adlarını önerir; yayınlamadan hiçbir atama değişmez. Adresler program içinde işlenir, dışarı gönderilmez. Süreler trafiksiz tahmindir; önce birkaç hatla denemenizi öneririz.",
+    "aciklama": "Servis, üst menüde kendi yerine taşındı: Plan, Servisler, Personel Ulaşımı, Maliyet ve Ayarlar. Program personel adreslerinden araç sayısını, güzergâhı, durakları ve servis adlarını önerir; yayınlamadan hiçbir atama değişmez. Adresler program içinde işlenir, dışarı gönderilmez. Süreler trafiksiz tahmindir; önce birkaç hatla denemenizi öneririz.",
     "nasil": "Servis › Plan",
     "hedef": "sayfa:servis"
    },
@@ -548,7 +666,7 @@
     "baslik": "Yetkiler sıkılaştırıldı",
     "tur": "onemli",
     "kitle": "ust",
-    "aciklama": "Firma ve banka ekranları, yedek alma, tahliye listesi ve bazı menü işlemleri artık rol kontrolünden geçer. Kurum şifrelerini yalnız maaş görme yetkisi olan roller görür. Parola değişince o kullanıcının açık oturumları kapanır. Daha önce bu ekranları açabilen bir kullanıcı yetki uyarısı alırsa rolünü kontrol edin.",
+    "aciklama": "Firma ve banka ekranları, yedek alma, tahliye listesi ve bazı menü işlemleri artık rol kontrolünden geçer. Kurum şifrelerini yalnız maaş görme yetkisi olan roller görür. Şifre değişince o kullanıcının açık oturumları kapanır. Daha önce bu ekranları açabilen bir kullanıcı yetki uyarısı alırsa rolünü kontrol edin.",
     "nasil": "Sistem › Kullanıcı ve Güvenlik › Yetki Matrisi"
    },
    {
@@ -607,7 +725,7 @@
     "baslik": "Yeni modül: Servis Takip",
     "tur": "yeni",
     "kitle": "personel_disi",
-    "aciklama": "Personel servislerinin takibi. Güzergahları kullanıcı ekler / çıkarır (firma, plaka, şoför, kapasite, saatler). Personel servise ve durağa tarihli atanır, değişince eski kayıt geçmişte kalır. Yeni giren personel 'atanmamış' uyarısıyla çıkar, servis kullanmayan nedeniyle (şirket aracı, kendi aracı, yol parası) 'Kullanmıyor' işaretlenir, ayrılan listeden düşer. Servis Çizelgesi (kim hangi serviste), şoför listeleri (personel telefonu ve bölüm isteğe bağlı) ve aylık maliyet (güzergah, firma, bölüm; ek sefer; KDV) Excel / PDF alınır. Excel'den toplu aktarım vardır. Yeni 'Servis Sorumlusu' rolü yalnız bu modülü görür, yetkiler Yetki Matrisi'nden değiştirilebilir. Bordroya bağlı değildir.",
+    "aciklama": "Personel servislerinin takibi. Güzergâhları kullanıcı ekler / çıkarır (firma, plaka, şoför, kapasite, saatler). Personel servise ve durağa tarihli atanır, değişince eski kayıt geçmişte kalır. Yeni giren personel 'atanmamış' uyarısıyla çıkar, servis kullanmayan nedeniyle (şirket aracı, kendi aracı, yol parası) 'Kullanmıyor' işaretlenir, ayrılan listeden düşer. Servis Çizelgesi (kim hangi serviste), şoför listeleri (personel telefonu ve bölüm isteğe bağlı) ve aylık maliyet (güzergâh, firma, bölüm; ek sefer; KDV) Excel / PDF alınır. Excel'den toplu aktarım vardır. Yeni 'Servis Sorumlusu' rolü yalnız bu modülü görür, yetkiler Yetki Matrisi'nden değiştirilebilir. Bordroya bağlı değildir.",
     "nasil": "Servis"
    },
    {
@@ -676,7 +794,7 @@
     "tur": "yeni",
     "kitle": "personel_disi",
     "aciklama": "Onaylı ayda puantaj yeniden hesaplanmadığı için geçmiş ay düzeltmeleri bordroya yansımıyordu, onay kişi kişi açılamıyordu. Artık seçtiğiniz ayların bütün bordro onayları gerekçeyle tek seferde kalkar: rakamlar silinmez (Taslak), kümülatif vergi matrahı geri alınır, istenirse PDKS aylık puantaj kilidi ve ayın maaş kilitleri de açılır, ayın puantajı yeniden hesaplanır. Düzeltmeden sonra Onay Merkezi'nden yeniden onaylanır. Yönetici / İ.K. Müdürü; İşlem Geçmişi'ne yazılır.",
-    "nasil": "Onay Merkezi › ↩ Ay Onayını Kaldır  ya da  Bordro › tabloda sağ tık › Ayın Bordro Onayını Kaldır"
+    "nasil": "Onay Merkezi › ↩ Ay Onayını Kaldır ya da Bordro › tabloda sağ tık › Ayın Bordro Onayını Kaldır"
    },
    {
     "baslik": "Saklama süresi engeline rağmen personel silme (PDKS basımları korunur)",
@@ -690,7 +808,7 @@
     "tur": "yeni",
     "kitle": "personel_disi",
     "aciklama": "BES tutarı, oranı, türü değişince ya da cayma işlenince artık hangi aydan geçerli olacağı ve personelin yazılı talebi sorulur: imzalı dilekçe hemen eklenebilir, 'bekleniyor' olarak takip edilebilir ya da 'gerekmez' işaretlenir; talep dilekçesi doldurulmuş olarak yazdırılır. Her değişiklik geçmişte kalır (eski → yeni, geçerli ay, talep tarihi, belge, kaydeden). Bordro her ay O AYDA GEÇERLİ tanımla hesaplanır - önceden tutar değişince onaylanmamış geçmiş aylar da yeni tutarla hesaplanıyordu. İmzalı dilekçe özlüğe 'BES Değişiklik Talep Dilekçesi' olarak kaydedilir; dilekçesi beklenenler BES listesinde kırmızı görünür.",
-    "nasil": "Personel kartı › BES › Değişiklik Geçmişi  ya da  Finans › BES › sağ tık › Değişiklik Geçmişi"
+    "nasil": "Personel kartı › BES › Değişiklik Geçmişi ya da Finans › BES › sağ tık › Değişiklik Geçmişi"
    },
    {
     "baslik": "Zorla silmede 'PDKS kayıtları da silinsin' seçeneği",
@@ -797,7 +915,7 @@
     "baslik": "Marka aylık sosyal performans bildirimi (denetim)",
     "tur": "yeni",
     "kitle": "personel_disi",
-    "aciklama": "Markanın tedarikçi portalındaki aylık sosyal veri formu: işçi profili, istifa (çıkış koduna göre), ücret ortalamaları ve toplamları (resmi bordro / gerçek ödenen - portala hangisinin gideceğini siz seçersiniz), çalışma saatleri ve haftalık 60/72/90 saat aşımı (PDKS), devamsızlık, eğitim, iş kazası. Program hesaplayamadıkları (şikâyetler, temsilciler, terfi) 'Yapılacaklar'da elle girilir. Ay onaylanınca değerler donar; portalın Excel şablonu tek tuşla doldurulur, ücret / puantaj / kaza / ayrılanlar destek belgeleri üretilir. Ocak'tan bu yana her ay seçilebilir.",
+    "aciklama": "Markanın tedarikçi portalındaki aylık sosyal veri formu: işçi profili, istifa (çıkış koduna göre), ücret ortalamaları ve toplamları (resmî bordro / gerçek ödenen - portala hangisinin gideceğini siz seçersiniz), çalışma saatleri ve haftalık 60/72/90 saat aşımı (PDKS), devamsızlık, eğitim, iş kazası. Program hesaplayamadıkları (şikâyetler, temsilciler, terfi) 'Yapılacaklar'da elle girilir. Ay onaylanınca değerler donar; portalın Excel şablonu tek tuşla doldurulur, ücret / puantaj / kaza / ayrılanlar destek belgeleri üretilir. Ocak'tan bu yana her ay seçilebilir.",
     "nasil": "Denetim › Marka Aylık Sosyal Performans (denetim).",
     "hedef": "eylem:_sosyal_performans",
     "menu": "Marka Aylık Sosyal Performans"
@@ -959,7 +1077,7 @@
     "baslik": "Disiplin: süreç sağ tıktan",
     "tur": "yeni",
     "kitle": "personel_disi",
-    "aciklama": "Disiplin listesinde kayda sağ tık: Süreci İlerlet (işlem türü), Resmi Evrak Üret, Savunmayı Gir, İmzalı Evrak Yükle / Görüntüle - detay penceresini açmadan.",
+    "aciklama": "Disiplin listesinde kayda sağ tık: Süreci İlerlet (işlem türü), Resmî Evrak Üret, Savunmayı Gir, İmzalı Evrak Yükle / Görüntüle - detay penceresini açmadan.",
     "nasil": "Tutanak ve Disiplin › kayda sağ tık.",
     "hedef": "",
     "menu": ""
