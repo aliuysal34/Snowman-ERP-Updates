@@ -1,5 +1,74 @@
 [
  {
+  "surum": "1.1.43",
+  "tarih": "2026-12-17",
+  "maddeler": [
+   {
+    "baslik": "Elle girilen giriş / çıkış saatini silme",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Elle yanlış yazılan saat artık tek tek silinebilir: günün elle girilen saatleri listelenir, yalnız işaretlenen silinir. Cihazdan gelen basım silinmez. Bütün elle saatler silinirse elle düzeltmede yok sayılan cihaz basımları geri açılır. Silme nedeni Değişiklik Geçmişi'ne yazılır.",
+    "nasil": "PDKS › Günlük Takip / Aylık Puantaj / Bugün › kişiye sağ tık › Elle Girilen Saati Sil… (Saat Düzelt penceresinde de var)"
+   },
+   {
+    "baslik": "Kurum şifreleri ağdaki bilgisayardan da girilir",
+    "tur": "onemli",
+    "kitle": "ust",
+    "aciklama": "Yönetici, Patron ve İK Müdürü GİB / SGK kurum şifrelerini, ortakların e-Devlet şifresini ve ek SGK işyeri şifrelerini ağdaki bilgisayardan da girip değiştirebilir. Şifre ana bilgisayara gönderilip orada şifreli saklanır; kayıtlı şifre ağdaki bilgisayarda gösterilmez, boş bırakılan alan kayıtlı şifreyi silmez. Ortaklar listesine kayıtlı ortağın e-Devlet şifresini değiştirme düğmesi eklendi.",
+    "nasil": "Sistem › Firma ve Ortaklık Ayarları › Kurum Şifreleri / Ortaklar › 🔑 e-Devlet Şifresini Değiştir"
+   },
+   {
+    "baslik": "Klasörden okunan cihazda 'Cihazlardan Çek'",
+    "tur": "onemli",
+    "kitle": "personel_disi",
+    "aciklama": "Cihazı yedek klasöründen okunan firmada (Durum: Ortak (klasörden)) PDKS › Bugün'deki 'Cihazlardan Çek', tahliye listesindeki çekim ve 'Seçiliyi Çek' artık klasördeki yeni basımları hemen alır. 'Cihaz ekleyin' uyarısı yalnız hiç cihaz ya da klasör tanımlı değilse çıkar.",
+    "nasil": "PDKS › Bugün › Cihazlardan Çek"
+   },
+   {
+    "baslik": "Otomatik çekim: dakikada bir ve 5 dakikada bir",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Otomatik çekime 'Dakikada bir' ve '5 dakikada bir' eklendi. Bu kısa aralıklar yalnız yedek klasöründen okunan cihazlara uygulanır; cihaza doğrudan bağlanılanlar, aynı cihazı okuyan diğer programı bozmamak için en sık 15 dakikada bir okunur.",
+    "nasil": "PDKS › PDKS Ayarları › Cihazlar ve Ham Veri › Otomatik Çekim"
+   },
+   {
+    "baslik": "Yapılacaklar › Göster yalnız ilgili kayıtları açar",
+    "tur": "iyilestirme",
+    "kitle": "personel_disi",
+    "aciklama": "Açık istisna ('?') uyarısında Aylık Puantaj yalnız '?' günü olan kişilerle ve bu günler seçili açılır; 'Tümünü Göster' ile herkes görünür. Vardiyası atanmamış kişiler ve okunamayan cihaz uyarıları da yalnız ilgili kişileri / cihazı gösterir.",
+    "nasil": "PDKS › Bugün › Yapılacaklar › Göster"
+   },
+   {
+    "baslik": "Günlük Gelmeyenler Listesi düzeni",
+    "tur": "iyilestirme",
+    "kitle": "personel_disi",
+    "aciklama": "Elle yazmak için bırakılan boş satırlar sayfaya göre ayarlanır; liste tek sayfaya sığıyorsa 2. sayfa açılmaz, imza son sayfanın altındadır. Son sütunun adı 'Açıklama' oldu, genişledi ve uzun açıklamalar tek satırda kalır. Sıra dışındaki sütunlar sola dayalıdır.",
+    "nasil": "PDKS › Bugün › Gelmeyenler Listesi"
+   },
+   {
+    "baslik": "İzin listelerinde İşbaşı tarihi",
+    "tur": "iyilestirme",
+    "kitle": "personel_disi",
+    "aciklama": "Devam Eden İzin / Rapor ve Biten İzinler listelerinde Bitiş'ten sonra 'İşbaşı' sütunu var: bitişten sonraki ilk iş günü (kişinin vardiyasındaki hafta tatili ve resmî tatiller atlanır). Saatlik izinde boş kalır. Excel çıktısında da yer alır.",
+    "nasil": "İzin Yönetimi › Devam Eden İzin / Rapor"
+   },
+   {
+    "baslik": "Takvimde bugün işareti",
+    "tur": "iyilestirme",
+    "kitle": "hepsi",
+    "aciklama": "Program gece açık kalsa da sol alttaki takvim gün değişince bugünü doğru işaretler.",
+    "nasil": ""
+   },
+   {
+    "baslik": "Ağ servisi açılamayınca program kapanmıyor",
+    "tur": "iyilestirme",
+    "kitle": "ust",
+    "aciklama": "Ana bilgisayarda ağ servisinin kapısı başka bir program tarafından kullanılıyorsa (ya da program iki kez açılmışsa) program kapanmak yerine uyarı verir ve bu bilgisayarda çalışmaya devam eder.",
+    "nasil": ""
+   }
+  ]
+ },
+ {
   "surum": "1.1.42",
   "tarih": "2026-12-14",
   "maddeler": [
