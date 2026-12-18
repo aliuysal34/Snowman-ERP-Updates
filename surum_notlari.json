@@ -1,5 +1,139 @@
 [
  {
+  "surum": "1.1.44",
+  "tarih": "2026-12-17",
+  "maddeler": [
+   {
+    "baslik": "Servis durak listesi ve tahmini saatler",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Her servisin durakları sırasıyla tutulur: durağa sabah geliş ve akşam bırakış saati, kaç kişi bindiği, konumu. Saatler vardiya işbaşı ve paydosuna, duraklar arası yol süresine göre hesaplanır (trafiksiz tahmin); servis kaydına elle kalkış saati yazılırsa o esas alınır. Durak sırası değiştirilebilir, haritadan konumu seçilebilir, adı değişince yolcuların durağı da değişir. Plan yayınlanınca duraklar plandan kurulur. Eski '01 - Durak' biçimindeki adlar numarasız olur (sıra durak listesinde).",
+    "nasil": "Servis › Servisler › servisi seçin › Duraklar sekmesi (sağ tık: Yukarı / Aşağı Taşı, Haritadan Konum Seç, Yeni Durak…)",
+    "menu": "Servisler"
+   },
+   {
+    "baslik": "Şoför güzergâh kartı (telefondan okunan QR)",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Şoföre verilecek kart: durak sırası, sabah / akşam saati, binen kişi sayısı, fabrikaya varış ve kalkış. Altındaki QR telefon kamerasıyla okutulunca rota Yandex Haritalar ya da Navigasyon'da açılır (sabah ve akşam ayrı; uzun güzergâh birkaç QR'a bölünür). Kartta kişi adı yoktur, QR'da yalnız durak konumu vardır. Şoför yolcu listesine durağın tahmini saati eklendi.",
+    "nasil": "Servis › Servisler › 🖨 Yazdır › Bu servisin / Tüm güzergâh kartları"
+   },
+   {
+    "baslik": "Uzun izindeki yolcu listeden geçici düşer",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Onaylı uzun izin ya da raporda olan (varsayılan 5 gün ve üzeri) yolcu, o günlerin şoför listesine yazılmaz; sayısı listenin altında belirtilir. Servis kaydı değişmez, izin bitince kendiliğinden listeye döner. Servisler ekranında yolcunun yanında 'Doğum izni, dönüş …' notu görünür.",
+    "nasil": "Servis › Plan › ⚙ Ayarlar › Yolcu listesinden düşen izin (en az)"
+   },
+   {
+    "baslik": "Servis değişiklik listesi",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Seçilen tarihler arasında servise binecek, binmeyecek (servisten çıkan, başka servise geçen, işten ayrılan), durağı değişecek, izne çıkacak ve izinden dönecek kişiler; servis firmasına ve şoföre verilir. Yazdırılır, PDF ya da Excel olur.",
+    "nasil": "Servis › Servisler › 🖨 Yazdır › Değişiklik listesi…"
+   },
+   {
+    "baslik": "Doluluk ve birleştirme önerisi",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Her servisin dolu koltuk oranı, az dolu servisler ve aynı vardiyada yolcuları tek araca sığan, durakları yakın servis çiftleri. Servis Maliyeti yetkisi olana aylık ücret, kişi başı maliyet ve tahmini tasarruf da görünür.",
+    "nasil": "Servis › Servisler › 🖨 Yazdır › Doluluk ve birleştirme önerisi"
+   },
+   {
+    "baslik": "Personel servis bilgi fişi",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Yeni gelen ya da servisi değişen personele verilecek küçük fiş: servis, plaka, şoför ve telefonu, durağı, servisin durağa geliş saati, akşam kalkış saati; durağın yeri QR ile telefonda açılır. Bir sayfaya üç fiş basılır.",
+    "nasil": "Servis › Servisler › yolcuları seçin › sağ tık › 🪪 Servis Bilgi Fişi"
+   },
+   {
+    "baslik": "Servis vardiyaları",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Vardiyalı çalışmaya hazırlık: her servis vardiyası (işbaşı / paydos) ayrı planlanır, aynı araç iki vardiyada ayrı servis olur. Personel PDKS vardiyasına göre eşleşir; eşleşmeyen herkes ilk vardiyadadır, tek vardiyalı firmada bir şey yapmak gerekmez. Vardiyası değişen yolcu 'servis bekleyen' listesine düşer, öneriler aynı vardiyanın servisinden gelir.",
+    "nasil": "Servis › Plan › ⚙ Ayarlar › 🕒 Servis Vardiyaları…"
+   },
+   {
+    "baslik": "Araç ve şoför evrakı, süre uyarısı",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Her servisin araç muayenesi, trafik sigortası, koltuk sigortası, ruhsat, şoför ehliyeti, SRC, psikoteknik, adli sicil gibi belgeleri bitiş tarihi ve taranmış dosyasıyla tutulur. Süresi 30 gün içinde dolacak ya da dolmuş belge için bir kez bildirim gelir; ⋯ Diğer düğmesinde uyarı sayısı görünür.",
+    "nasil": "Servis › Servisler › ⋯ Diğer › 📄 Araç ve Şoför Evrakı…"
+   },
+   {
+    "baslik": "Servis kazası İSG'ye iş kazası olarak",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Servis kazasında o servisin yolcularından etkilenenler seçilir; her biri için İSG iş kazası penceresi tarih, yer ve açıklamayla dolu açılır, kontrol edip kaydedilir. Kaza 3 iş günü içinde SGK'ya bildirilmelidir. İş kazası kaydı İSG Takibi yetkisi ister.",
+    "nasil": "Servis › Servisler › ⋯ Diğer › ⚠ Servis Kazası…"
+   },
+   {
+    "baslik": "Boşalan servis koltuğu bildirimi",
+    "tur": "iyilestirme",
+    "kitle": "personel_disi",
+    "aciklama": "İşten ayrılan yolcunun koltuğu boşalınca, servis bekleyen personel varsa bir kez bildirim gelir; tıklayınca bekleyenlerin önerileri açılır.",
+    "nasil": "",
+    "hedef": "eylem:_servis_bekleyenler"
+   },
+   {
+    "baslik": "Windows rota motorunu engellese de plan kurulur",
+    "tur": "onemli",
+    "kitle": "personel_disi",
+    "aciklama": "Bazı bilgisayarlarda Windows Akıllı Uygulama Denetimi rota motorunu engellediği için 'Plan kurulamadı: DLL load failed' hatası çıkıyordu. Artık plan programın kendi yedek hesabıyla kurulur (koltuk ve süre sınırları aynı); rotalar biraz daha uzun olabilir, plan ekranında belirtilir.",
+    "nasil": "Servis › Plan › Planı Yeniden Kur"
+   },
+   {
+    "baslik": "Servis rotası Yandex'te açılır",
+    "tur": "iyilestirme",
+    "kitle": "personel_disi",
+    "aciklama": "Servisler ekranındaki rota artık Yandex Haritalar'da açılır (Google telefonda en çok 3 ara durak gösteriyordu). Yalnız durak konumu gönderilir; ad ve adres gönderilmez.",
+    "nasil": "Servis › Servisler › ⋯ Diğer › 🧭 Yandex'te Aç"
+   },
+   {
+    "baslik": "Servis bilgilerini sağ tıktan düzeltme",
+    "tur": "iyilestirme",
+    "kitle": "personel_disi",
+    "aciklama": "Açılmış serviste yanlış girilen ad, firma, plaka, şoför, telefon, koltuk sayısı, kalkış saatleri ve ücret servis listesinde sağ tıkla da düzeltilir (Düzenle düğmesi ve çift tıkla aynı pencere).",
+    "nasil": "Servis › Servisler › servise sağ tık (ya da ⋯ Diğer) › ✏️ Servis Bilgilerini Düzenle…"
+   },
+   {
+    "baslik": "Rapor ve izne belge yükleme",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "Elle girilen rapora ya da izne kaydederken raporun / belgenin taranmış hâli (PDF ya da resim) eklenebilir. Unutulduysa kayıttan sonra sağ tıkla ya da Kaydı Düzenle penceresinden yüklenir, yanlış belge değiştirilir (eskisi özlükte geçmişe alınır). Belge personelin özlük dosyasında da görünür.",
+    "nasil": "İzin › Yeni İzin › Belge: 📎 Seç… · kayıttan sonra: izin listesinde sağ tık › 📎 Belge Yükle / Değiştir… ya da 📄 Belgeyi Aç"
+   },
+   {
+    "baslik": "Elden raporun SGK onay belgesi",
+    "tur": "yeni",
+    "kitle": "personel_disi",
+    "aciklama": "e-Vizite'ye düşmeyen, elle girilen raporlarda 'SGK'ya elle bildirildi' işaretlendikten sonra e-Vizite'den alınan onay belgesi yüklenebilir (işaretlerken de sorulur). Raporun kendisi de aynı yerden eklenir. Belgeli raporda 📎 işareti görünür; belgeler özlükte de durur.",
+    "nasil": "Mevzuat › SGK e-Vizite Raporları › elden rapora sağ tık › 📎 SGK Onay Belgesini Ekle… / 📎 Rapor Belgesini Ekle…"
+   },
+   {
+    "baslik": "Personel özlük dosyası takılmadan açılır",
+    "tur": "onemli",
+    "kitle": "personel_disi",
+    "aciklama": "Özlük dosyası açılınca maaşın Net / Brüt karşılığı hesaplanırken (yılın önceki aylarının vergi matrahı) pencere bir süre donuyordu; terminalde daha uzun sürüyordu. Hesap artık arka planda yapılır: pencere hemen kullanılır, karşılık birkaç saniye içinde yerine gelir ('≈ hesaplanıyor…').",
+    "nasil": ""
+   },
+   {
+    "baslik": "Gelmeyenler listesinde işbaşı tarihi",
+    "tur": "iyilestirme",
+    "kitle": "personel_disi",
+    "aciklama": "Listenin altındaki İzinli / Raporlu bölümünde açıklama 'Başlangıç: … Bitiş: … İşbaşı: …' biçiminde yazılır; işbaşı, kişinin vardiyasına göre bitişten sonraki ilk iş günüdür. Açıklama tek satırda kalsın diye öteki sütunlar daraldı; başlık satırı ortalı ve büyük harf (yazıcı, PDF, Excel).",
+    "nasil": "PDKS › Bugün / Günlük Takip › 📋 Gelmeyenler Listesi"
+   },
+   {
+    "baslik": "Gelmeyene açıklama yazıldıktan sonra girilen rapor",
+    "tur": "onemli",
+    "kitle": "personel_disi",
+    "aciklama": "Gelmeyenler ekranında açıklama kaydedilen kişiye aynı gün rapor ya da izin girilip onaylanınca kişi 'İzinsiz' kalıyor, İzinli / Raporlu bölümüne inmiyordu (kaydedilen not o anki 'İzinsiz' tespitini de saklıyordu). Artık onaylı izin / rapor varken eski 'İzinsiz' notu geçersiz sayılır: kişi Raporlu / İzinli olur, alt bölüme iner, açıklamaya tarihler gelir; yazılan izin veren yetkili korunur. Elle 'Çıkış Yapılacak' seçimi değişmez.",
+    "nasil": "PDKS › 📋 Gelmeyenler Listesi"
+   }
+  ]
+ },
+ {
   "surum": "1.1.43",
   "tarih": "2026-12-17",
   "maddeler": [
